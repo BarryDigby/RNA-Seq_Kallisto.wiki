@@ -1,6 +1,16 @@
-Welcome to the RNA-Seq_Kallisto wiki!
+# RNA Seq analysis using Kallisto
+***
+## Dataset:
+In this analysis, the researcher has captured exosomes from human malignant melanoma cell line (A375) and the human lung cancer cell line (A549) and added them to primary human epidermal melanocytes, (NHEM-c cells). There are triplicates of each cell line: 
+* NHEM-c (Control)
+* NHEM-c + A549 exosomes (Lung)
+* NHEM-c + A375 exosomes (Melanoma)
 
-This Wiki gives a brief overview of RNA-Seq analysis using 'reference free' methods, that is, pseudo alignment to the human transcriptome (cDNA). 
+The researcher is interested in characterising the transcriptional profile of each transfected cell line, in an effort to elucidate the tumor pathways mediated by A375 & A549 tumor exosomes. ![.](https://github.com/BarryDigby/RNA-Seq_Kallisto/blob/master/Images/Screenshot%20from%202020-01-12%2016-41-48.png)
 
-#### Starting Point:
-This tutorial begins after the QC step, which you should be able to replicate using the RNA-Seq_Isoform_Analysis QC steps, and thus will not be repeated here. 
+### Data Access:
+The FASTQ files for the analysis were retrieved using the SRA-Toolkit ```fastq-dump``` (SRR3939067 - SRR3939075). The GEO page for the analysis can be found [at this link](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2247542). Further information regarding the sequencing runs for each sample can be found [here](https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP079185&o=acc_s%3Aa). 
+
+For the sake of the tutorial, trimmed FASTQ files have been provided at the following location on lugh: ```/data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Data```. Copy the files to your own directory. 
+
+
