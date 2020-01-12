@@ -1,7 +1,7 @@
 # Kallisto Index
 Before aligning reads to the reference cDNA Transcriptome, we will need to index it for fast access in the quantification step. Below is a section of code that performs cDNA indexing from the ```kallisto_quant_SE.nf``` script that is available in the ***<> code*** section of this repository.
 
-```
+```nextflow 
 #!/usr/bin/env nextflow
 
 params.transcriptome = "/data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Reference/Homo_sapiens.GRCh38.cdna.all.fa"
