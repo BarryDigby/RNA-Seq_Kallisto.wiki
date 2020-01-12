@@ -8,6 +8,8 @@ In this analysis, the researcher has captured exosomes from human malignant mela
 
 The researcher is interested in characterising the transcriptional profile of each transfected cell line, in an effort to elucidate the tumor pathways mediated by A375 & A549 tumor exosomes. ![.](https://github.com/BarryDigby/RNA-Seq_Kallisto/blob/master/Images/Screenshot%20from%202020-01-12%2016-41-48.png)
 
+https://www.sciencedirect.com/science/article/pii/S0014482719305646?via%3Dihub
+
 ### Data Access:
 The FASTQ files for the analysis were retrieved using the SRA-Toolkit ```fastq-dump``` (SRR3939067 - SRR3939075). The GEO page for the analysis can be found [at this link](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2247542). Further information regarding the sequencing runs for each sample can be found [here](https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP079185&o=acc_s%3Aa). 
 
