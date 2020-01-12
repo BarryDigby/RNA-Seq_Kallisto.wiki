@@ -1,6 +1,6 @@
 To estimate the abundance of transcripts in our bulk RNA-Seq samples, we will use ```kallisto quant```. The following snippet of code is taken from ```kallisto_quant_SE.nf``` in the **<> code** section.
 
-```
+```nextflow
 process Quantification {
         publishDir "Kallisto_Quant/", mode:'copy'
 
