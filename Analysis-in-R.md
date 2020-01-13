@@ -25,8 +25,6 @@ If ```install.packages()``` does not work, then the package is available at ```B
 # Goals of the Analysis:
 In the [published paper](https://www.sciencedirect.com/science/article/pii/S0014482719305646?via%3Dihub), the bioinformatician performs a DE analysis and provides a top 5 list of enriched pathways for each comparison.
 
-Let's try to make this paper more visually appealing by adding:
-* PCA plots
-* Heatmaps of DE genes
+Let's try to make this analysis more visually appealing by using various R packages to portray the same information in a more concise manner. 
 
 If time permits, we can take the analysis further by performing a co-expression analysis on the DE genes. Co-expression infers co-regulation thus identifying upregulated subnetworks will provide valuable information on perturbed biological pathways mediated by tumor exosomes.  
