@@ -1,5 +1,5 @@
 # R Packages
-For this section of the tutorial, I will provide you with a ```.Rmd``` file to work through to perform a differential gene expression analysis. Please install the following packages in R before beggining the analysis:
+For this section of the tutorial, I will provide you with a ```.Rmd``` file you can find in **<> code**  to work through to perform a differential gene expression analysis. Please install the following packages in R before beginning the analysis:
 ```R
 library(plyr)
 library(biomaRt)
