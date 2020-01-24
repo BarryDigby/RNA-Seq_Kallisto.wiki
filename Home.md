@@ -15,4 +15,11 @@ The FASTQ files for the analysis were retrieved using the SRA-Toolkit ```fastq-d
 
 For the sake of the tutorial, trimmed FASTQ files have been provided at the following location on lugh: ```/data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Data```. 
 
+To run the analysis, `cd` into your directory on lugh:
+
+```bash
+cd/data/MSc/2019/username
+
+nextflow -C $HOME/.nextflow/config -bg -q run /data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Nextflow/kallisto_quant_SE.nf -with-singularity /data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Singularity/RNA-Seq.simg 
+```
 
