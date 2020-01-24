@@ -13,6 +13,6 @@ https://www.sciencedirect.com/science/article/pii/S0014482719305646?via%3Dihub
 ### Data Access:
 The FASTQ files for the analysis were retrieved using the SRA-Toolkit ```fastq-dump``` (SRR3939067 - SRR3939075). The GEO page for the analysis can be found [at this link](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2247542). Further information regarding the sequencing runs for each sample can be found [here](https://trace.ncbi.nlm.nih.gov/Traces/study/?acc=SRP079185&o=acc_s%3Aa). 
 
-For the sake of the tutorial, trimmed FASTQ files have been provided at the following location on lugh: ```/data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Data```. Copy the files to your own directory. 
+For the sake of the tutorial, trimmed FASTQ files have been provided at the following location on lugh: ```/data/MA5112/Practicals/RNA-Seq/Kallisto_Practical/Data```. 
 
 
