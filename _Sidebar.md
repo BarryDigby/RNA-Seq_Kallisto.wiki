@@ -1,12 +1,12 @@
 # Order of Analysis
-* [**1. Home**][home]
-* [**2. Reference Files**][ref]
-* [**3. Genome Index**][idx]
-* [**4. Expression Estimation**][quant]
+* [**1. Introduction**][into]
+* [**2. FastQC + Trimming**][fqc]
+* [**3. Kallisto Quantification**][idx]
+* [**4. Dataset**][dset]
 * [**5. Analysis in R**][R]
 
-[home]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki
-[ref]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Reference-Files
-[idx]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Index-Genome
-[quant]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Expression-Estimation
+[intro]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Introduction
+[fqc]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/FastQC---Trimming
+[idx]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Kallisto-Quantification
+[dset]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Dataset
 [R]: https://github.com/BarryDigby/RNA-Seq_Kallisto/wiki/Analysis-in-R
