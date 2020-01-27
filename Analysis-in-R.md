@@ -19,6 +19,7 @@ library(devtools)
 #install_github("ctlab/fgsea") #not on bioconductor or R repo
 library(fgsea)
 library(GOplot)
+library(pvclust)
 ```
 
 If ```install.packages()``` does not work, then the package is available at ```BiocManager::install()```. The one exception is ```fgsea``` which we will pull from github. 
