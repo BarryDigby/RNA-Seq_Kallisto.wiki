@@ -1,5 +1,16 @@
 # RNA Seq analysis using Kallisto
 ***
+
+<center>
+
+|          Module         |  Time  |
+|:-----------------------:|:------:|
+|    FastQC + Trimming    | 30 min |
+| Kallisto Quantification | 30 min |
+|     DESeq2 Analysis     | 1 hour |
+
+</center>
+
 ## Dataset:
 In this analysis, the researcher has captured exosomes from human malignant melanoma cell line (A375) and the human lung cancer cell line (A549) and added them to primary human epidermal melanocytes, (NHEM-c cells). There are triplicates of each cell line: 
 * NHEM-c (Control)
