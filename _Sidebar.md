@@ -1,5 +1,5 @@
 # Order of Analysis
-* [**1. Introduction**][into]
+* [**1. Introduction**][intro]
 * [**2. FastQC + Trimming**][fqc]
 * [**3. Kallisto Quantification**][idx]
 * [**4. Dataset**][dset]
