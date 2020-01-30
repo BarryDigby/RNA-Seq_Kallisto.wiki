@@ -1,5 +1,8 @@
 ## Module 2 (30 mins)
 
+## Kallisto
+The paper for kallisto can be found [at this link](https://www.nature.com/articles/nbt.3519.pdf). A good breakdown of the paper and its concepts are available [here](http://tinyheero.github.io/2015/09/02/pseudoalignments-kallisto.html). 
+
 #### Reference cDNA 
 Using Stringtie for RNA-Seq, we aligned to the human reference genome. However, when using Kallisto, we will be aligning reads directly to _cDNA/Transcriptome_ sequences. For this tutorial, we will use ENSEMBL as the reference. The reference file is hosted at `/data/MA5112/Practicals/RNA-Seq/Kallisto/Reference` and does not need to be copied to your directory. 
 
