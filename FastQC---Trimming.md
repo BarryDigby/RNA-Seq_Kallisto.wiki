@@ -104,7 +104,7 @@ Uniform sequence distribution length is typical from an Illumina sequencing run.
 *** 
 
 ## Trimming + FastQC
-Get back to your home directory on `/data/MSc/2019/username`. For this step, run the following block of code in your directory: 
+Now we will execute a nextflow script to perform adapter trimming and quality filtering on the raw reads. Move back to your directory at `/data/MSc/2019/username`. For this step, run the following block of code in your directory: 
 ```
 nextflow -C $HOME/.nextflow/config \
 -bg -q run /data/MA5112/Practicals/RNA-Seq/Stringtie_Practical/Nextflow/Trim_reads_QC.nf \
@@ -182,14 +182,18 @@ process multiqc {
 ```
 
 #### BBDUK flags:
+##### Generic Flags:
  * `-Xmxg` A java memory configuration
  * `in1`, `in2` paired end reads
  * `out1`, `out2` trimmed output pair
+##### Adapter removal
  * `literal` partial string of the illumina universal adapter. Alternative is to use `ref` and provide a path to a file of adapters in FASTA format. 
- * `minlen` minimum length of output reads
- * `ktrim -r` trim from the right of the read
  * `k` specifies the kmer size to use (must be at most the length of the adapters)
- * `trimq` trim bases below a PHRED score of 20 (discards rest of read, do not set higher). 
+ * `ktrim -r` trim from the right of the read
+##### Quality filter
+ * `minlen` minimum length of output reads
+ * `qtrim` perform quality filtering at the 5' and 3' ends (rl). Can use sliding window (w)
+ * `trimq` trim bases below a PHRED score of 20.
 
 ### Output files:
 ```
